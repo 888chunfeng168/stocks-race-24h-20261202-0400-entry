@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/888chunfeng168/stocks-race-24h-20261202-0400-entry/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/888chunfeng168/stocks-race-24h-20261202-0400-entry/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/888chunfeng168/stocks-race-24h-20261202-0400-entry/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/888chunfeng168/stocks-race-24h-20261202-0400-entry/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 # stocks-race-24h-20261202-0400-entry
 
@@ -33,6 +33,19 @@ All money math is exact `BigInt` micro-USDC; only the log-return signals use
 floats, and they are pure functions of the bars, so two runs agree exactly.
 The bot never reads the wall clock, the environment, or any file: time is the
 bar time of each batch, and the session clock is derived from it.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+It reads `agent-fun/bars-replay/v1` lines on stdin and writes one reply per
+batch on stdout.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
 
 ## Local grade (dev window)
 
